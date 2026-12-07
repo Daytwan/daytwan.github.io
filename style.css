@@ -1,48 +1,50 @@
-body {
+* {
   margin: 0;
-  background-size: contain;
-  background-position: top;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
   background-color: antiquewhite;
   color: black;
-  display: flex;
-  flex-direction: column;
-  justify-content: start;
+    display: grid;
+    grid-auto-rows: auto;
 }
 
 .title {
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
 
-h1 {
-  color: gold;
-  text-shadow: black;
-  font-weight: bold;
-  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
-  text-align: center;
+.container {
+    grid-auto-columns: auto;
+    background-color: yellow;
+    box-sizing: border-box;
+    width:50px;
 }
 
-h2.visuals {
-  color: gold;
+h1 {
+    background-color:green;
+  color: black;
+  font-weight: bold;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  text-align: start;
+  font-size: 42px;
+}
+
+h2 {
+    background-color: red;
+}
+
+h3 {
+    background-color:pink;
+  text-align: justify;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 22px;
+  font-weight: bold;
 }
 
 .visuals {
+    background-color: yellow;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
-  flex-direction: row;
 }
 
 img {
+    background-color: blue;
   width: 300px;
   height: auto;
-}
-
-div.visuals {
-  color: red;
-}
-
-footer {
-  align-content: flex-end;
-  background-color: black;
-  flex-basis: auto;
 }
